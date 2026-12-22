@@ -1,106 +1,59 @@
-# IBM SpaceX Capstone Project
+# IBM SpaceX Data Science Capstone Project
 
 ## Project Overview
-
-This project is the final capstone project of the IBM Data Science Professional Certificate.
-
-The project focuses on analyzing SpaceX Falcon 9 launch data to investigate the factors associated with first-stage landing success.
-
-The analysis follows an end-to-end Data Science workflow, covering data collection, data wrangling, exploratory data analysis, data visualization, geospatial analysis, and machine learning.
+This project analyzes historical SpaceX Falcon 9 launch records to investigate launch performance and identify factors associated with successful first-stage landings. It combines data collection, data wrangling, exploratory data analysis, SQL queries, interactive visualizations, and machine learning.
 
 ## Project Objectives
+- Collect and prepare SpaceX Falcon 9 launch data.
+- Explore launch patterns and landing outcomes.
+- Analyze launch records using SQL.
+- Visualize geographical relationships between launch sites and nearby infrastructure.
+- Develop and evaluate a machine learning classification model to predict first-stage landing outcomes.
 
-The main objectives of this project are to:
+## Data Collection
+Data was collected using two approaches:
 
-- Collect and prepare SpaceX launch data for analysis.
-- Clean and transform datasets using Python.
-- Explore launch data using SQL queries.
-- Identify patterns and relationships through exploratory data analysis.
-- Visualize launch sites and geographical information.
-- Apply machine learning techniques to predict first-stage landing outcomes.
+- **SpaceX API:** Retrieved launch information, booster versions, and launch site details using Python Requests and API data processing.
+- **Web Scraping:** Used Python Requests and BeautifulSoup to retrieve and parse Wikipedia launch records. Extracted the Falcon 9 launch table and converted it into a Pandas DataFrame using `pd.read_html()`.
 
-## Tools and Technologies
+## Data Analysis and Visualization
+The project includes:
+- Data wrangling and data quality assessment using Pandas.
+- Exploratory Data Analysis (EDA) using Python.
+- SQL analysis using SQLite to examine mission outcomes, booster versions, and launch sites.
+- Interactive geographical maps using Folium to visualize launch sites and proximity to nearby infrastructure.
+- An interactive dashboard built with Plotly Dash.
 
-| Category | Tools |
-|---|---|
-| Programming Language | Python |
-| Data Analysis | Pandas, NumPy |
-| Database | SQL, SQLite |
-| Data Visualization | Matplotlib, Seaborn, Plotly |
-| Geospatial Analysis | Folium |
-| Machine Learning | Scikit-learn |
-| Development Environment | Jupyter Notebook |
+## Machine Learning
+Developed and optimized a classification model using Scikit-learn to predict Falcon 9 first-stage landing outcomes.
 
-## Project Structure
+Model optimization was performed using GridSearchCV, and performance was evaluated using cross-validation, test accuracy, and a confusion matrix.
 
-```text
-IBM-SpaceX-Capstone/
-│
-├── Data_Collection.ipynb
-├── Data_Wrangling.ipynb
-├── EDA_SQL.ipynb
-├── EDA_Visualisation.ipynb
-├── Folium_Maps.ipynb
-├── Machine_Learning.ipynb
-│
-├── README.md
-└── .gitignore
-```
+**Key Result:** The optimized model achieved 94.44% test accuracy, correctly classifying 17 out of 18 test samples.
 
-## Project Methodology
+## Repository Structure
+The repository contains the following project notebooks:
 
-### 1. Data Collection
+1. `Data_Collection.ipynb`
+2. `Data_Wrangling.ipynb`
+3. `EDA_SQL.ipynb`
+4. `EDA_Visualisation.ipynb`
+5. `Folium_Maps.ipynb`
+6. `Machine_Learning.ipynb`
 
-Collected SpaceX launch data from available sources and prepared the datasets for subsequent analysis.
+## Technologies Used
+- Python
+- Pandas and NumPy
+- Requests and BeautifulSoup
+- SQLite and SQL
+- Matplotlib and Seaborn
+- Folium
+- Plotly Dash
+- Scikit-learn
+- Jupyter Notebook
 
-**Notebook:** `Data_Collection.ipynb`
+## Project Author
+**Abdallah Mohamed Ashour Hassanin**
 
-### 2. Data Wrangling
-
-Performed data cleaning and transformation to prepare the collected data for analysis.
-
-**Notebook:** `Data_Wrangling.ipynb`
-
-### 3. Exploratory Data Analysis with SQL
-
-Used SQL queries to investigate the launch dataset, explore launch characteristics, and identify relevant patterns.
-
-**Notebook:** `EDA_SQL.ipynb`
-
-### 4. Data Visualization
-
-Explored the dataset through visualizations to investigate relationships and trends in SpaceX launch records.
-
-**Notebook:** `EDA_Visualisation.ipynb`
-
-### 5. Geospatial Analysis
-
-Used Folium to create geographical visualizations and explore the distribution of SpaceX launch sites.
-
-**Notebook:** `Folium_Maps.ipynb`
-
-### 6. Machine Learning
-
-Applied machine learning techniques using Scikit-learn to analyze launch data and predict Falcon 9 first-stage landing outcomes.
-
-**Notebook:** `Machine_Learning.ipynb`
-
-## Project Deliverables
-
-The repository includes six Jupyter Notebooks documenting the main stages of the project, from data collection to machine learning.
-
-Each notebook contains the corresponding implementation, analysis, and outputs.
-
-## Conclusion
-
-This project demonstrates the practical application of Data Science concepts and tools to a real-world aerospace dataset.
-
-It provided hands-on experience in data collection, data preparation, SQL-based analysis, data visualization, geospatial analysis, and predictive machine learning.
-
----
-
-**Project:** IBM SpaceX Capstone
-
-**Program:** IBM Data Science Professional Certificate
-
-**Platform:** GitHub
+## Project Repository
+[IBM SpaceX Data Science Capstone – GitHub](https://github.com/ashourabdullah111-cmd/IBM-SpaceX-Capstone)
